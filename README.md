@@ -1,6 +1,6 @@
-# Daisy - Library Management System
+# SmartShelf - Library Management System
 
-Daisy is a full-stack application designed for managing library resources, including books, users, and issue records. It features a React-based frontend and a Node.js/Mongoose-based backend.
+SmartShelf is a full-stack application designed for managing library resources, including books, users, and issue records. It features a React-based frontend and a Node.js/Mongoose-based backend.
 
 ## Project Structure
 
